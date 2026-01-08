@@ -8,16 +8,32 @@ Inspired by the [VLA-Handbook](https://github.com/sou350121/VLA-Handbook), this 
 
 ## 🗺️ Learning Roadmap
 
-```mermaid
-graph TD
-    A["Raw Count Matrix (Genes x Cells)"] --> B["Seurat Object Creation"]
-    B --> C["Quality Control (QC) & Filtering"]
-    C --> D["Normalization (Log-Scaling)"]
-    D --> E["Feature Selection (HVGs)"]
-    E --> F["Scaling & PCA"]
-    F --> G["Clustering (SNN) & UMAP"]
-    G --> H["Marker Identification (DE)"]
-    H --> I["Cell Type Annotation"]
+```text
+[ Raw Count Matrix ]
+         |
+         v
+[ Seurat Object Creation ]
+         |
+         v
+[ Quality Control & Filtering ]
+         |
+         v
+[ Normalization (Log-Scaling) ]
+         |
+         v
+[ Feature Selection (HVGs) ]
+         |
+         v
+[ Scaling & PCA Reduction ]
+         |
+         v
+[ Clustering & UMAP Vis ]
+         |
+         v
+[ Marker Identification ]
+         |
+         v
+[ Cell Type Annotation ]
 ```
 
 ---
